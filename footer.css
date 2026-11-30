@@ -2,3 +2,9 @@
 .kl-shared-footer .brand img.kl-official-logo{background:transparent!important;padding:0!important;border:0;box-shadow:none;}
 
 .kl-shared-footer .copyright{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}.kl-shared-footer .legal-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}.kl-shared-footer .legal-links a,.kl-shared-footer .legal-links button{font:inherit;color:#b9bdc5;background:none;border:0;padding:0;cursor:pointer;text-decoration:none}.kl-shared-footer .legal-links a:hover,.kl-shared-footer .legal-links button:hover{color:#fff;text-decoration:underline}.kl-shared-footer .legal-links>*+*{border-left:1px solid #ffffff35;padding-left:16px}@media(max-width:650px){.kl-shared-footer .copyright{align-items:flex-start;flex-direction:column}}
+
+/* Full-width footer legal row */
+.kl-shared-footer .wrap > .copyright{display:flex;width:100%;max-width:none;box-sizing:border-box;align-items:center;justify-content:space-between;text-align:left;flex-wrap:nowrap;gap:16px}
+.kl-shared-footer .copyright > span{flex:0 0 auto}
+.kl-shared-footer .copyright > .legal-links{display:flex;width:auto;margin:0 0 0 auto;justify-content:flex-end;text-align:right;flex-wrap:wrap}
+@media(max-width:760px){.kl-shared-footer .wrap > .copyright{flex-direction:column;align-items:flex-start;flex-wrap:wrap}.kl-shared-footer .copyright > span{flex:auto}.kl-shared-footer .copyright > .legal-links{margin:0;justify-content:flex-start;text-align:left}}
