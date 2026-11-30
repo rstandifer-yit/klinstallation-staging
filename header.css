@@ -1,0 +1,92 @@
+.kl-shared-topbar .wrap, .kl-shared-header .wrap{max-width:1240px;margin:auto;padding:0 30px}
+.kl-shared-header .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 24px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--red);color:#fff;border:1px solid var(--red);transition:.2s}
+.kl-shared-header .btn:hover{background:#b60f1b}
+.kl-shared-header .btn.outline{background:transparent;border-color:#fff}
+.kl-shared-header .btn.outline:hover{background:#fff;color:#111}
+.topbar{background:#101216;color:#c7cbd1;font-size:12px;padding:9px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:20px}
+.header{background:#fff;position:sticky;top:0;z-index:30;box-shadow:0 3px 18px #00000012}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:24px;letter-spacing:-.055em}
+.brandmark{display:inline-block;background:var(--red);color:#fff;padding:10px 12px;font-weight:900;letter-spacing:-.08em}
+.brand small{display:block;font-size:9px;letter-spacing:.13em;font-weight:700;color:#4a4d52}
+.links{display:flex;gap:30px;align-items:center;font-size:13px;font-weight:750}
+.links a:hover{color:var(--red)}
+.nav .btn{padding:13px 18px}
+.menu-toggle{display:none;background:transparent;border:0;font-size:26px}
+@media (max-width:900px){.links{gap:15px}
+.nav .btn{display:none}}
+@media (max-width:650px){.kl-shared-topbar .wrap, .kl-shared-header .wrap{padding:0 20px}
+.topbar .wrap{display:block}
+.topbar span:last-child{display:none}
+.nav{height:70px}
+.menu-toggle{display:block}
+.links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;box-shadow:0 8px 20px #0002}
+.links.open{display:flex}}
+.brand .kl-official-logo{display:block;width:255px;max-width:100%;height:auto;object-fit:contain}
+.brand{align-items:center}
+@media (max-width:600px){.brand .kl-official-logo{width:195px}}
+.services-dropdown{position:relative;display:flex;align-items:center}
+.services-trigger{display:inline-flex;gap:6px;align-items:center;padding:16px 0}
+.services-submenu{display:none;position:absolute;top:100%;left:0;min-width:215px;background:white;box-shadow:0 12px 30px #0002;border-top:3px solid var(--red);z-index:50;flex-direction:column}
+.services-submenu a{padding:14px 18px;white-space:nowrap;font-size:13px}
+.services-submenu a:hover{background:#f5f5f5}
+.services-dropdown:hover .services-submenu,.services-dropdown:focus-within .services-submenu{display:flex}
+@media (max-width:650px){.services-dropdown{display:block;width:100%}
+.services-trigger{padding:0}
+.services-submenu{display:flex;position:static;box-shadow:none;border-top:0;padding-left:18px;margin-top:10px;min-width:0}
+.services-submenu a{padding:9px 0}}
+.header .nav{height:112px;min-height:112px;gap:18px}
+.header .brand{flex:0 0 190px;width:190px;min-width:190px;align-self:center}
+.header .brand .kl-official-logo{width:190px!important;height:94px!important;max-width:190px!important;object-fit:contain!important}
+.header .links{gap:23px;flex-wrap:nowrap}
+.header .links>a{white-space:nowrap}
+@media (max-width:1050px){.header .nav{height:auto;min-height:104px}
+.header .links{gap:12px}
+.header .brand{flex-basis:165px;min-width:165px}
+.header .brand .kl-official-logo{width:165px!important;height:83px!important}}
+@media (max-width:650px){.header .nav{min-height:94px}}
+.header .nav{min-height:100px;height:auto;padding-top:9px;padding-bottom:9px}
+.header .brand .kl-official-logo{height:85px!important;width:185px!important;object-fit:contain!important}
+.services-submenu{min-width:245px}
+.services-submenu a{white-space:normal}
+@media (max-width:850px){.header .brand .kl-official-logo{width:160px!important;height:80px!important}}
+@media  (min-width: 1061px) {.header .nav{ min-height: 138px; }
+.header .brand{ flex: 0 0 290px; width: 290px; min-width: 290px; }
+.header .brand .kl-official-logo{ width: 290px !important; max-width: 290px !important; height: 124px !important; }}
+@media  (min-width: 851px) and (max-width: 1060px) {.header .nav{ min-height: 124px; }
+.header .brand{ flex: 0 0 225px; width: 225px; min-width: 225px; }
+.header .brand .kl-official-logo{ width: 225px !important; max-width: 225px !important; height: 105px !important; }
+.header .links{ gap: 12px; }}
+@media  (min-width: 651px) and (max-width: 850px) {.header .brand{ flex: 0 0 195px; width: 195px; min-width: 195px; }
+.header .brand .kl-official-logo{ width: 195px !important; max-width: 195px !important; height: 88px !important; }}
+@media  (max-width: 650px) {.header .nav{ min-height: 96px; }
+.header .brand{ flex: 0 1 225px; width: 225px; min-width: 0; }
+.header .brand .kl-official-logo{ width: 225px !important; max-width: 100% !important; height: 88px !important; }
+.header .links{ top: 96px; }}
+.kl-shared-header,.kl-shared-topbar{--red:#e31827;color:#1b1d22;font-family:Arial,Helvetica,sans-serif}.kl-shared-topbar{color:#c7cbd1}.kl-shared-header a,.kl-shared-topbar a{text-decoration:none;color:inherit}.kl-shared-header .btn{color:#fff}.kl-shared-header .links a:hover{color:#e31827}.kl-shared-header .menu-toggle{cursor:pointer}.kl-shared-header a:focus-visible,.kl-shared-header button:focus-visible{outline:3px solid #e31827;outline-offset:3px}
+
+/* Shared header sizing revision */
+.kl-shared-header .links{font-size:18px;gap:24px}
+.kl-shared-header .services-submenu a{font-size:17px}
+.kl-shared-header .nav>.btn{font-size:16px;white-space:nowrap}
+.kl-shared-header .nav{box-sizing:border-box}
+@media (min-width:1101px){
+.kl-shared-header .nav{min-height:154px}
+.kl-shared-header .brand{flex:0 0 340px;width:340px;min-width:340px}
+.kl-shared-header .brand .kl-official-logo{width:340px!important;max-width:340px!important;height:146px!important}
+}
+@media (min-width:1101px) and (max-width:1250px){.kl-shared-header .links{gap:15px}.kl-shared-header .nav>.btn{padding:12px 14px}}
+@media (max-width:1100px){
+.kl-shared-header .nav{min-height:110px;position:relative}
+.kl-shared-header .brand{flex:0 1 250px;width:250px;min-width:0}
+.kl-shared-header .brand .kl-official-logo{width:250px!important;max-width:100%!important;height:100px!important}
+.kl-shared-header .menu-toggle{display:block;margin-left:auto}
+.kl-shared-header .nav>.btn{display:none}
+.kl-shared-header .links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:flex-start;gap:16px;box-shadow:0 8px 20px #0002;max-height:70vh;overflow:auto}
+.kl-shared-header .links.open{display:flex}
+.kl-shared-header .services-dropdown{display:block;width:100%}
+.kl-shared-header .services-trigger{padding:0}
+.kl-shared-header .services-submenu{display:flex;position:static;box-shadow:none;border:0;padding-left:18px;margin-top:10px;min-width:0}
+.kl-shared-header .services-submenu a{padding:9px 0}
+}
