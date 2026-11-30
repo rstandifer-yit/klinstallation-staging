@@ -16,5 +16,5 @@
     }
   }
   load('shared-header', 'header.html');
-  load('shared-footer', 'footer.html?v=20261130-3');
+  load('shared-footer', 'footer.html?v=20261130-4');
 })();
